@@ -1,0 +1,58 @@
+{
+  "model": "Random Forest",
+  "parametreler": {
+    "max_depth": 5,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "ozellik_sirasi": [
+    "ates",
+    "nabiz",
+    "solunum",
+    "yas",
+    "bacak_sicakligi",
+    "dis_eti_rengi",
+    "kapiller_dolum",
+    "agri",
+    "bagirsak_sesi",
+    "karin_siskinligi"
+  ],
+  "onnx_girdi_adi": "X",
+  "esik_orta": 0.48,
+  "esik_yuksek": 0.74,
+  "cv_sonuclari": {
+    "Dummy (en sık sınıf)": {
+      "CV roc_auc": "0.500 ± 0.000",
+      "CV recall": "1.000 ± 0.000",
+      "CV f1": "0.774 ± 0.006",
+      "CV accuracy": "0.632 ± 0.009",
+      "Eğitim ROC-AUC": "0.500"
+    },
+    "Lojistik Regresyon": {
+      "CV roc_auc": "0.779 ± 0.096",
+      "CV recall": "0.897 ± 0.052",
+      "CV f1": "0.816 ± 0.051",
+      "CV accuracy": "0.745 ± 0.071",
+      "Eğitim ROC-AUC": "0.830"
+    },
+    "Random Forest": {
+      "CV roc_auc": "0.801 ± 0.089",
+      "CV recall": "0.876 ± 0.056",
+      "CV f1": "0.817 ± 0.054",
+      "CV accuracy": "0.752 ± 0.075",
+      "Eğitim ROC-AUC": "0.957"
+    }
+  },
+  "egitim_ornek_sayisi": 293,
+  "ortam": {
+    "python": "3.12.10",
+    "scikit-learn": "1.9.1",
+    "islemci": "AMD Ryzen 5 7640HS (12 çekirdek)",
+    "ram_gb": 15.3,
+    "grid_search_suresi_sn": {
+      "Lojistik Regresyon": 0.4,
+      "Random Forest": 21.6
+    },
+    "final_egitim_suresi_sn": 0.37
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "ozellik_sirasi": [
+    "ates",
+    "nabiz",
+    "solunum",
+    "yas",
+    "bacak_sicakligi",
+    "dis_eti_rengi",
+    "kapiller_dolum",
+    "agri",
+    "bagirsak_sesi",
+    "karin_siskinligi"
+  ],
+  "onnx_girdi_adi": "X",
+  "esik_orta": 0.48,
+  "esik_yuksek": 0.74,
+  "model": "Random Forest",
+  "parametreler": {
+    "max_depth": 5,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "egitim_ornek_sayisi": 293,
+  "gecerli_araliklar": {
+    "ates": [
+      35.400001525878906,
+      40.29999923706055
+    ],
+    "nabiz": [
+      30.0,
+      184.0
+    ],
+    "solunum": [
+      9.0,
+      96.0
+    ]
+  },
+  "normal_degerler": {
+    "ates": 37.8,
+    "nabiz": 36,
+    "solunum": 10,
+    "bacak_sicakligi": 1,
+    "dis_eti_rengi": 1,
+    "kapiller_dolum": 1,
+    "agri": 1,
+    "bagirsak_sesi": 2,
+    "karin_siskinligi": 1
+  },
+  "performans": {
+    "tekrarli_cv_roc_auc": [
+      0.755,
+      0.066
+    ],
+    "tekrarli_cv_recall": [
+      0.922,
+      0.055
+    ],
+    "test": {
+      "ROC-AUC": 0.675,
+      "Recall": 0.957,
+      "Precision": 0.682,
+      "F1": 0.796,
+      "Accuracy": 0.693
+    },
+    "test_roc_auc_guven_araligi": [
+      0.537,
+      0.806
+    ]
+  },
+  "karisiklik_matrisi": {
+    "TN": 7,
+    "FP": 21,
+    "FN": 2,
+    "TP": 45
+  },
+  "roc": {
+    "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      0.036,
+      0.036,
+      0.107,
+      0.107,
+      0.143,
+      0.214,
+      0.214,
+      0.214,
+      0.214,
+      0.286,
+      0.286,
+      0.321,
+      0.321,
+      0.321,
+      0.321,
+      0.393,
+      0.393,
+      0.429,
+      0.429,
+      0.464,
+      0.464,
+      0.571,
+      0.571,
+      0.607,
+      0.607,
+      0.679,
+      0.679,
+      0.786,
+      0.786,
+      0.893,
+      0.893,
+      1.0
+    ],
+    "tpr": [
+      0.0,
+      0.021,
+      0.128,
+      0.128,
+      0.191,
+      0.191,
+      0.213,
+      0.213,
+      0.213,
+      0.234,
+      0.277,
+      0.319,
+      0.319,
+      0.489,
+      0.489,
+      0.532,
+      0.596,
+      0.638,
+      0.638,
+      0.66,
+      0.66,
+      0.723,
+      0.723,
+      0.787,
+      0.787,
+      0.915,
+      0.915,
+      0.936,
+      0.936,
+      0.957,
+      0.957,
+      0.979,
+      0.979,
+      1.0,
+      1.0
+    ]
+  },
+  "permutasyon_onemi": {
+    "Karın şişkinliği": 0.044,
+    "Nabız": 0.035,
+    "Ağrı": 0.021,
+    "Yaş": 0.005,
+    "Diş eti rengi": 0.005,
+    "Bağırsak sesi": 0.002,
+    "Ateş": -0.001,
+    "Kapiller dolum": -0.003,
+    "Solunum": -0.004,
+    "Bacak sıcaklığı": -0.007
+  },
+  "veri_kaynagi": "UCI Machine Learning Repository – Horse Colic (McLeish & Cecile, 1989), CC BY 4.0, doi:10.24432/C58W23"
+}

@@ -1,0 +1,6 @@
+,ROC-AUC,ROC-AUC,Recall (eşik 0.48),Recall (eşik 0.48)
+,mean,std,mean,std
+model,,,,
+Dummy,0.5,0.0,1.0,0.0
+Lojistik Regresyon,0.743,0.07,0.909,0.064
+Random Forest,0.755,0.066,0.922,0.055

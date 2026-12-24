@@ -1,0 +1,11 @@
+Boş bırakılan,Test ROC-AUC,Düşüş
+Nabız,0.644,0.03
+Ağrı,0.663,0.012
+Karın şişkinliği,0.664,0.011
+Yaş,0.67,0.005
+Ateş,0.674,0.001
+Kapiller dolum,0.676,-0.001
+Bacak sıcaklığı,0.682,-0.007
+Diş eti rengi,0.682,-0.008
+Bağırsak sesi,0.682,-0.008
+Solunum,0.684,-0.009
